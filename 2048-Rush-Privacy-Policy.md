@@ -2,7 +2,7 @@
 
 Last updated December 13, 2026
 
-This policy explains how AEM Games (Ahmet Emre Mermer) handles information in 2048 Rush for Android, including information processed by its advertising and purchase services.
+This policy explains how AEM Games (we, us, or our) handles information in 2048 Rush for Android, including information processed by its advertising and purchase services.
 
 ## Game progress and settings
 
